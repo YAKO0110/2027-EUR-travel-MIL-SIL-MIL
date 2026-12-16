@@ -532,7 +532,7 @@
 
   <div class="controls no-print">
     <div class="search-row">
-      <input type="text" id="q" placeholder="搜尋城市、航班號、飯店名稱或關鍵字（例如：FR 278、臥鋪、西西里、阿瑪菲、待訂）..." oninput="render()">
+      <input type="text" id="q" placeholder="搜尋城市、航班號、飯店名稱或關鍵字（例如：EZY3531、臥鋪、西西里、阿瑪菲、待訂）..." oninput="render()">
       <div class="filter-chips" id="filter-chips">
         <button class="chip active" data-filter="all" onclick="setFilter('all')">全部 16 天</button>
         <button class="chip" data-filter="flight" onclick="setFilter('flight')">✈️ 搭機日</button>
@@ -604,7 +604,7 @@ const DAYS = [
     flags: { flight: true, move: true, pending: false },
     transports: [
       { icon: "✈️", badge: "北歐航空 SK687", time: "17:00 CPH T3 → 19:10 MXP T1", detail: "豪經艙 Z（飛行 2h10m）", tag: "抵米蘭領取 6 人大行李" },
-      { icon: "✈️", badge: "瑞安航空 FR 278", time: "21:30 MXP T1 → 23:10 BRI", detail: "Malta Air 營運（飛行 1h40m｜同航廈轉機間隔 2h20m）", tag: "PLUS 含 20KG 託運" },
+      { icon: "✈️", badge: "易捷航空 EZY3531", time: "22:00 MXP → 23:40 BRI", detail: "直飛（飛行 1h40m｜轉機間隔 2h50m，easyJet 通常於 MXP T2 登機）", tag: "含託運行李" },
       { icon: "🚕", badge: "計程車／接駁", time: "約 20–25 分鐘", detail: "巴里機場 BRI → 巴里市中心公寓（6 人分乘 2 台車或預約接送）", tag: "" }
     ],
     stay: {
@@ -617,7 +617,7 @@ const DAYS = [
       booked: true
     },
     plan: "白天在哥本哈根新港（Nyhavn）悠閒散步午餐，約 14:30 返回機場即可；晚間抵巴里後直接入住市中心公寓連住 3 晚，免除隔天搬行李。",
-    tip: "⚠️ 23:10 抵達巴里，請事先與房東確認深夜自助入住／領鑰匙方式。"
+    tip: "⚠️ 23:40 抵達巴里（深夜抵達），請務必事先與房東確認凌晨自助入住／領鑰匙方式；另請留意米蘭 MXP T1 領行李後轉赴 T2 接駁時間。"
   },
   {
     day: "D4", date: "06/14 (一)", route: "巴里市區巡禮 ＋ 波利尼亞諾 Polignano a Mare", stayId: "s3",
